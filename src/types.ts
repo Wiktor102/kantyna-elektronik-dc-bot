@@ -1,8 +1,8 @@
 export interface Menu {
-    weekRange: string;
-    days: Record<string, string[]>;
+	weekRange: string;
+	days: Record<string, string[]>;
 }
 
 export interface DayCommands {
-    [command: string]: string;
+	[command: string]: string;
 }
